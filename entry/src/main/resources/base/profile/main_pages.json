@@ -1,0 +1,13 @@
+{
+  "src": [
+    "pages/Index",
+    "pages/Login",
+    "pages/ProductDetail",
+    "pages/OrderCreate",
+    "pages/OrderList",
+    "pages/OrderDetail",
+    "pages/Payment",
+    "pages/UserAuth",
+    "pages/FosterCareCreate"
+  ]
+}

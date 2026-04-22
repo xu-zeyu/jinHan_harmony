@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.hvigor/
+.ohos/
+node_modules/
+oh_modules/
+build/
+*/build/
+local.properties
+*.hap
+*.keystore
+*.p12
